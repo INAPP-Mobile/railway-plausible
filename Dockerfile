@@ -1,4 +1,4 @@
-FROM ghcr.io/plausible/community-edition:v3.2.1
+FROM ghcr.io/plausible/community-edition:v3.2.2
 
 ENV PORT=8000
 
